@@ -30,4 +30,4 @@ It is one HTML file with plain JavaScript, no framework and no build step.
 Open `index.html` in a browser. Images and fonts need an internet connection.
 
 ## Credits
-Built with help from Claude (AI). Item images are Valve artwork from Steam's image host. Image links and item data come from [ByMykel/CSGO-API](https://github.com/ByMykel/CSGO-API). Not affiliated with Valve.
+Item images are Valve artwork from Steam's image host. Image links and item data come from [ByMykel/CSGO-API](https://github.com/ByMykel/CSGO-API). Not affiliated with Valve.
