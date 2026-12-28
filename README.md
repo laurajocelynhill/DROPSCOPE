@@ -4,7 +4,7 @@ I've always been really into CSGO, and I've spent more money on crates, trading 
 
 So I made DropScope. It follows one skin: how you got it, what you spent, and what you actually ended up with.
 
-**All activity and prices are invented.** LJHILL is a demo profile, and no Steam account is accessed.
+**All activity and prices are invented.** LJHILL is my demo profile, and my Steam account is not accessed.
 
 ## What you can do
 - Step through three items on an animated timeline
